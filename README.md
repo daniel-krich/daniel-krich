@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/daniel-krich/)
 [![GitHub](https://img.shields.io/badge/GitHub-daniel--krich-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/daniel-krich)
-[![Website]([https://img.shields.io/badge/Portfolio-6a2dba?style=flat-square](https://img.shields.io/badge/GitHub-daniel--krich-181717?style=flat-square&logo=github&logoColor=white))](https://daniel-krich.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-20248a?style=flat-square&logo=react)](https://daniel-krich.github.io/)
 
 </div>
 
